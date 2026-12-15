@@ -1,0 +1,9 @@
+{
+  "mqtt": {"url":"mqtt://192.168.1.10:1883","baseTopic":"zigbee2mqtt","username":"sentinela_leitura","passwordEnv":"SENTINELA_MQTT_PASSWORD"},
+  "homeAssistant": {"url":"http://192.168.1.10:8123","tokenEnv":"SENTINELA_HA_TOKEN"},
+  "devices":[
+    {"id":"WIFI-01","name":"Medidor do painel","brand":"Shelly","model":"Pro 3EM","machine":"BT-03","profile":"shelly2","ip":"192.168.1.20","component":"em:0","phase":"a","username":"admin","passwordEnv":"SENTINELA_SHELLY_PASSWORD"},
+    {"id":"BLE-01","name":"Temperatura ambiente","brand":"Shelly","model":"BLU H&T","profile":"haBLE","entities":{"temperature":"sensor.troque_temperatura","humidity":"sensor.troque_umidade","battery":"sensor.troque_bateria"},"maxAgeSeconds":1800},
+    {"id":"ZB-01","name":"Medidor Zigbee","brand":"Nova Digital","model":"MS-63A","profile":"z2m","topic":"nome_no_zigbee2mqtt","maxAgeSeconds":600}
+  ]
+}
